@@ -1,0 +1,9 @@
+# Arkham Horror Deck List
+# Format: Quantity x Card Name
+
+2x Astounding Revelation
+1x Backpack
+1x Daisy's Tote Bag
+2x Deep Knowledge
+1x Dream Diary
+2x Magnifying Glass
